@@ -10,7 +10,7 @@ warnings.filterwarnings("ignore")
 
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "car_price_model.pkl"
-DATA_PATH = BASE_DIR / "car_prediction_dataset_2500_rows(1).csv"
+DATA_PATH = BASE_DIR / "car_prediction_dataset_2500_rows.csv"
 
 st.set_page_config(
     page_title="Car Price Predictor",
